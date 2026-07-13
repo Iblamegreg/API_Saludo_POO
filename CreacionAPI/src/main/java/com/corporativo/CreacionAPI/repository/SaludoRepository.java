@@ -1,0 +1,9 @@
+package com.corporativo.CreacionAPI.repository;
+
+import com.corporativo.CreacionAPI.model.Saludo;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface SaludoRepository extends JpaRepository<Saludo, Long> {
+}
